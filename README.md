@@ -52,6 +52,6 @@ Methods: For deposit, withdraw, and displaying details
 
 # 👨‍💻 Author
 
-Usman Shah
+Muhammad Furqan Iftikhar
 📧 GitHub: @mfurqaniftikhar
 
